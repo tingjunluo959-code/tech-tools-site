@@ -5,14 +5,22 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:22:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:55:59 +0000</lastBuildDate>
     <item>
       <title>2026: Top 5 未分类 Tools to Watch</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-tools-54b89f90.html</link>
       <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-tools-54b89f90.html</guid>
-      <pubDate>Sun, 29 Nov 2026 05:22:24 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:55:59 +0000</pubDate>
       <category>未分类</category>
       <description>Top tools in 未分类 A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
+    </item>
+    <item>
+      <title>IconJar 3: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-30-iconjar-3-fd1a38e7.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-30-iconjar-3-fd1a38e7.html</guid>
+      <pubDate>Mon, 30 Nov 2026 05:55:59 +0000</pubDate>
+      <category>未分类</category>
+      <description>Quick overview IconJar 3 is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: Every icon you own, in one…</description>
     </item>
     <item>
       <title>ro: A Tool Worth Watching</title>
@@ -23,20 +31,20 @@
       <description>Quick overview ro is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: I won&#39;t bother you That short des…</description>
     </item>
     <item>
-      <title>Ploid: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-28-ploid-e2a1983b.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-28-ploid-e2a1983b.html</guid>
-      <pubDate>Sat, 28 Nov 2026 06:03:57 +0000</pubDate>
-      <category>AI</category>
-      <description>Quick overview Ploid is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: People search for AI agents, ac…</description>
-    </item>
-    <item>
       <title>2026: Top 5 AI Tools to Watch</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
       <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
       <pubDate>Sat, 28 Nov 2026 06:03:57 +0000</pubDate>
       <category>AI</category>
       <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
+    </item>
+    <item>
+      <title>Ploid: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-28-ploid-e2a1983b.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-28-ploid-e2a1983b.html</guid>
+      <pubDate>Sat, 28 Nov 2026 06:03:57 +0000</pubDate>
+      <category>AI</category>
+      <description>Quick overview Ploid is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: People search for AI agents, ac…</description>
     </item>
     <item>
       <title>ExtraOrbital: A Tool Worth Watching</title>
@@ -157,14 +165,6 @@
       <pubDate>Fri, 13 Nov 2026 04:51:27 +0000</pubDate>
       <category>AI</category>
       <description>Quick overview Insight7 Voice AI Agents is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: AI voice age…</description>
-    </item>
-    <item>
-      <title>CALL-E: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-12-call-e-f916492b.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-12-call-e-f916492b.html</guid>
-      <pubDate>Thu, 12 Nov 2026 05:33:55 +0000</pubDate>
-      <category>AI</category>
-      <description>Quick overview CALL E is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Make phone calls with your AI…</description>
     </item>
   </channel>
 </rss>
