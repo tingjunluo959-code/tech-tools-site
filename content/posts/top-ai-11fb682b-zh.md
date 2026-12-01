@@ -1,7 +1,7 @@
 ---
 category: AI
 content_type: ranking
-date: '2026-11-28T06:03:57+00:00'
+date: '2026-12-01T14:04:24+00:00'
 lang: zh
 original_link: https://www.producthunt.com/
 slug: top-ai-11fb682b
@@ -13,22 +13,22 @@ translation_slug: top-ai-11fb682b
 
 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。
 
-### 1. [Ploid: A Tool Worth Watching]({{affiliate_url|https://www.producthunt.com/products/ploid}})
+### 1. [Besydr: A Tool Worth Watching]({{affiliate_url|https://www.producthunt.com/products/besydr}})
 
 这是近期值得继续观察的候选工具，建议先小范围试用。
 
-### 2. [ExtraOrbital: A Tool Worth Watching]({{affiliate_url|https://www.producthunt.com/products/extraorbital-deleted-1365752}})
+### 2. [Ploid: A Tool Worth Watching]({{affiliate_url|https://www.producthunt.com/products/ploid}})
 
 这是近期值得继续观察的候选工具，建议先小范围试用。
 
-### 3. [PartGenie 2.0: A Tool Worth Watching]({{affiliate_url|https://www.producthunt.com/products/partgenie}})
+### 3. [ExtraOrbital: A Tool Worth Watching]({{affiliate_url|https://www.producthunt.com/products/extraorbital-deleted-1365752}})
 
 这是近期值得继续观察的候选工具，建议先小范围试用。
 
-### 4. [Ohhai: A Tool Worth Watching]({{affiliate_url|https://www.producthunt.com/products/ohhai}})
+### 4. [PartGenie 2.0: A Tool Worth Watching]({{affiliate_url|https://www.producthunt.com/products/partgenie}})
 
 这是近期值得继续观察的候选工具，建议先小范围试用。
 
-### 5. [tday.com: A Tool Worth Watching]({{affiliate_url|https://www.producthunt.com/products/markup-one}})
+### 5. [Ohhai: A Tool Worth Watching]({{affiliate_url|https://www.producthunt.com/products/ohhai}})
 
 这是近期值得继续观察的候选工具，建议先小范围试用。
