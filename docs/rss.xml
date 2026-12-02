@@ -5,7 +5,15 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:04:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:54:48 +0000</lastBuildDate>
+    <item>
+      <title>Friday: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-02-friday-bb4a775f.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-02-friday-bb4a775f.html</guid>
+      <pubDate>Wed, 02 Dec 2026 19:54:48 +0000</pubDate>
+      <category>Developer Tools</category>
+      <description>Quick overview Friday is a recent Product Hunt launch listed in the Developer Tools category. The public feed describes it this way: Claude Code write…</description>
+    </item>
     <item>
       <title>Besydr: A Tool Worth Watching</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-01-besydr-bb7150ed.html</link>
@@ -157,14 +165,6 @@
       <pubDate>Sun, 15 Nov 2026 04:36:17 +0000</pubDate>
       <category>未分类</category>
       <description>Quick overview MAP &amp; GO! is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: See your day on the map Th…</description>
-    </item>
-    <item>
-      <title>Trainn MCP: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-14-trainn-mcp-834bdd0d.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-14-trainn-mcp-834bdd0d.html</guid>
-      <pubDate>Sat, 14 Nov 2026 04:44:48 +0000</pubDate>
-      <category>AI</category>
-      <description>Quick overview Trainn MCP is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Create product videos and…</description>
     </item>
   </channel>
 </rss>
