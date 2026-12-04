@@ -5,7 +5,15 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 23:29:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:45:34 +0000</lastBuildDate>
+    <item>
+      <title>Doodle 1.0 for Windows: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-04-doodle-1-0-for-windows-07079a25.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-04-doodle-1-0-for-windows-07079a25.html</guid>
+      <pubDate>Fri, 04 Dec 2026 12:45:34 +0000</pubDate>
+      <category>Collaboration</category>
+      <description>Quick overview Doodle 1.0 for Windows is a recent Product Hunt launch listed in the Collaboration category. The public feed describes it this way: Tal…</description>
+    </item>
     <item>
       <title>2026: Top 5 AI Tools to Watch</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
@@ -157,14 +165,6 @@
       <pubDate>Tue, 17 Nov 2026 06:18:44 +0000</pubDate>
       <category>未分类</category>
       <description>Quick overview readywhen is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: Your personal assistant th…</description>
-    </item>
-    <item>
-      <title>Emayler: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-16-emayler-f7ede8c3.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-16-emayler-f7ede8c3.html</guid>
-      <pubDate>Mon, 16 Nov 2026 04:32:43 +0000</pubDate>
-      <category>未分类</category>
-      <description>Quick overview Emayler is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: Custom email on your domain,…</description>
     </item>
   </channel>
 </rss>
