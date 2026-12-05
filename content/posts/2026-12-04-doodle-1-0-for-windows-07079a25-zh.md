@@ -4,7 +4,6 @@ content_type: product
 date: '2026-12-04T12:45:34+00:00'
 lang: zh
 link_status:
-  checked_at: '2026-12-04T12:45:34+00:00'
   error: HTTP 403
   ok: false
   status_code: 403

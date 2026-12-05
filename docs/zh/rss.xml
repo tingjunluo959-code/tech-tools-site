@@ -5,7 +5,23 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:45:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:50:38 +0000</lastBuildDate>
+    <item>
+      <title>2026 年值得关注的 5 个未分类工具</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</guid>
+      <pubDate>Sat, 05 Dec 2026 05:50:38 +0000</pubDate>
+      <category>未分类</category>
+      <description>未分类 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. Mikama for Stripe: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用。 2. IconJar…</description>
+    </item>
+    <item>
+      <title>Mikama for Stripe：值得关注的科技工具</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-05-mikama-for-stripe-2cb2c83c.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-05-mikama-for-stripe-2cb2c83c.html</guid>
+      <pubDate>Sat, 05 Dec 2026 05:50:38 +0000</pubDate>
+      <category>未分类</category>
+      <description>产品速览 Mikama for Stripe 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： Turn your Stripe Dashboard into a full set of books 从这段公开信息来…</description>
+    </item>
     <item>
       <title>Doodle 1.0 for Windows：值得关注的科技工具</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-04-doodle-1-0-for-windows-07079a25.html</link>
@@ -45,14 +61,6 @@
       <pubDate>Tue, 01 Dec 2026 14:04:24 +0000</pubDate>
       <category>AI</category>
       <description>产品速览 Besydr 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“AI”类别。官方 Feed 给出的原始简介是： A self learning supervisor for coding agents 从这段公开信息来看，它更适合被当作一个值得进一步了解的…</description>
-    </item>
-    <item>
-      <title>2026 年值得关注的 5 个未分类工具</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</guid>
-      <pubDate>Mon, 30 Nov 2026 05:55:59 +0000</pubDate>
-      <category>未分类</category>
-      <description>未分类 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. IconJar 3: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用。 2. ro: A Tool Worth…</description>
     </item>
     <item>
       <title>IconJar 3：值得关注的科技工具</title>
@@ -157,14 +165,6 @@
       <pubDate>Wed, 18 Nov 2026 05:44:45 +0000</pubDate>
       <category>AI</category>
       <description>产品速览 EkLine 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“AI”类别。官方 Feed 给出的原始简介是： AI SEO for Developer Tools and API first companies! 从这段公开信息来看，它更适合被当作一个值…</description>
-    </item>
-    <item>
-      <title>readywhen：值得关注的科技工具</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-11-17-readywhen-540274e0.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-11-17-readywhen-540274e0.html</guid>
-      <pubDate>Tue, 17 Nov 2026 06:18:44 +0000</pubDate>
-      <category>未分类</category>
-      <description>产品速览 readywhen 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： Your personal assistant that lives in email around the clock 从这段公开信息…</description>
     </item>
   </channel>
 </rss>
