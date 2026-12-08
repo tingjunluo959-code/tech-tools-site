@@ -5,14 +5,22 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:57:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:39:15 +0000</lastBuildDate>
     <item>
       <title>2026 年值得关注的 5 个未分类工具</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</link>
       <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</guid>
-      <pubDate>Mon, 07 Dec 2026 05:57:18 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 09:39:15 +0000</pubDate>
       <category>未分类</category>
-      <description>未分类 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. Spelly: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用。 2. Marsell: A Tool Wor…</description>
+      <description>未分类 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. Seekflo: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用。 2. Spelly: A Tool Wor…</description>
+    </item>
+    <item>
+      <title>Seekflo：值得关注的科技工具</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-08-seekflo-9409b3a9.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-08-seekflo-9409b3a9.html</guid>
+      <pubDate>Tue, 08 Dec 2026 09:39:15 +0000</pubDate>
+      <category>未分类</category>
+      <description>产品速览 Seekflo 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： Parallel dialing for more conversations at a lower cost 从这段公开信息来看，它更适合…</description>
     </item>
     <item>
       <title>Spelly：值得关注的科技工具</title>
@@ -157,14 +165,6 @@
       <pubDate>Sat, 21 Nov 2026 05:25:54 +0000</pubDate>
       <category>未分类</category>
       <description>产品速览 Same Moon 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： Free bedtime stories for children who had to leave home 从这段公开信息来看，它更…</description>
-    </item>
-    <item>
-      <title>TestSprite 4.0：值得关注的科技工具</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-11-20-testsprite-4-0-30ecd685.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-11-20-testsprite-4-0-30ecd685.html</guid>
-      <pubDate>Fri, 20 Nov 2026 05:32:24 +0000</pubDate>
-      <category>AI</category>
-      <description>产品速览 TestSprite 4.0 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“AI”类别。官方 Feed 给出的原始简介是： Fix one thing, break another? This agent checks it all 从这段公开信息来看…</description>
     </item>
   </channel>
 </rss>
