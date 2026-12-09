@@ -5,7 +5,23 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:39:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:20:35 +0000</lastBuildDate>
+    <item>
+      <title>Nano Banana 3: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-09-nano-banana-3-2fcebe00.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-09-nano-banana-3-2fcebe00.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:20:35 +0000</pubDate>
+      <category>AI</category>
+      <description>Quick overview Nano Banana 3 is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Google&#39;s image model wi…</description>
+    </item>
+    <item>
+      <title>2026: Top 5 AI Tools to Watch</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:20:35 +0000</pubDate>
+      <category>AI</category>
+      <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
+    </item>
     <item>
       <title>2026: Top 5 未分类 Tools to Watch</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-tools-54b89f90.html</link>
@@ -53,14 +69,6 @@
       <pubDate>Fri, 04 Dec 2026 12:45:34 +0000</pubDate>
       <category>Collaboration</category>
       <description>Quick overview Doodle 1.0 for Windows is a recent Product Hunt launch listed in the Collaboration category. The public feed describes it this way: Tal…</description>
-    </item>
-    <item>
-      <title>2026: Top 5 AI Tools to Watch</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
-      <pubDate>Thu, 03 Dec 2026 23:29:41 +0000</pubDate>
-      <category>AI</category>
-      <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
     </item>
     <item>
       <title>VoxFusion Command Mode: A Tool Worth Watching</title>
@@ -157,14 +165,6 @@
       <pubDate>Sun, 22 Nov 2026 04:51:30 +0000</pubDate>
       <category>AI</category>
       <description>Quick overview AI Context Flow MCP is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Memory you contro…</description>
-    </item>
-    <item>
-      <title>Same Moon: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-21-same-moon-60c3338c.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-21-same-moon-60c3338c.html</guid>
-      <pubDate>Sat, 21 Nov 2026 05:25:54 +0000</pubDate>
-      <category>未分类</category>
-      <description>Quick overview Same Moon is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: Free bedtime stories for c…</description>
     </item>
   </channel>
 </rss>
