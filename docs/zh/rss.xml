@@ -5,14 +5,22 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:20:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:45:44 +0000</lastBuildDate>
+    <item>
+      <title>AI Search Console by Writesonic：值得关注的科技工具</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-10-ai-search-console-by-writesonic-d06c6f9c.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-10-ai-search-console-by-writesonic-d06c6f9c.html</guid>
+      <pubDate>Thu, 10 Dec 2026 12:45:44 +0000</pubDate>
+      <category>AI</category>
+      <description>产品速览 AI Search Console by Writesonic 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“AI”类别。官方 Feed 给出的原始简介是： Search Console for ChatGPT: from mention to con…</description>
+    </item>
     <item>
       <title>2026 年值得关注的 5 个AI工具</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-ai-11fb682b.html</link>
       <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-ai-11fb682b.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:20:35 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 12:45:44 +0000</pubDate>
       <category>AI</category>
-      <description>AI 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. Nano Banana 3: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用。 2. VoxFusion Com…</description>
+      <description>AI 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. AI Search Console by Writesonic: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用…</description>
     </item>
     <item>
       <title>Nano Banana 3：值得关注的科技工具</title>
@@ -157,14 +165,6 @@
       <pubDate>Mon, 23 Nov 2026 05:31:18 +0000</pubDate>
       <category>未分类</category>
       <description>产品速览 Wispim 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： The teleprompter that follows your voice 从这段公开信息来看，它更适合被当作一个值得进一步了解的新工具…</description>
-    </item>
-    <item>
-      <title>AI Context Flow MCP：值得关注的科技工具</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-11-22-ai-context-flow-mcp-62ee19f4.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-11-22-ai-context-flow-mcp-62ee19f4.html</guid>
-      <pubDate>Sun, 22 Nov 2026 04:51:30 +0000</pubDate>
-      <category>AI</category>
-      <description>产品速览 AI Context Flow MCP 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“AI”类别。官方 Feed 给出的原始简介是： Memory you control, synced to every agent, tool and team 从这…</description>
     </item>
   </channel>
 </rss>
