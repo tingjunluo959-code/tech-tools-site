@@ -5,7 +5,15 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:30:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:31:00 +0000</lastBuildDate>
+    <item>
+      <title>ScreenFit: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-12-screenfit-0ac13853.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-12-screenfit-0ac13853.html</guid>
+      <pubDate>Sat, 12 Dec 2026 13:31:00 +0000</pubDate>
+      <category>Collaboration</category>
+      <description>Quick overview ScreenFit is a recent Product Hunt launch listed in the Collaboration category. The public feed describes it this way: Make your shared…</description>
+    </item>
     <item>
       <title>Behavly: A Tool Worth Watching</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-11-behavly-d94cd04a.html</link>
@@ -157,14 +165,6 @@
       <pubDate>Wed, 25 Nov 2026 06:47:07 +0000</pubDate>
       <category>AI</category>
       <description>Quick overview Ohhai is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Type messy, send clean: an AI k…</description>
-    </item>
-    <item>
-      <title>tday.com: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-24-tday-com-5a60d451.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-24-tday-com-5a60d451.html</guid>
-      <pubDate>Tue, 24 Nov 2026 08:09:10 +0000</pubDate>
-      <category>AI</category>
-      <description>Quick overview tday.com is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Ask your coding agent for a…</description>
     </item>
   </channel>
 </rss>
