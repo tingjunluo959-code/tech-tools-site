@@ -5,7 +5,23 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:31:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:28:03 +0000</lastBuildDate>
+    <item>
+      <title>kotodayori：值得关注的科技工具</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-13-kotodayori-4506f92b.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-13-kotodayori-4506f92b.html</guid>
+      <pubDate>Sun, 13 Dec 2026 11:28:03 +0000</pubDate>
+      <category>未分类</category>
+      <description>产品速览 kotodayori 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： Type safe webhook routing for every runtime 从这段公开信息来看，它更适合被当作一个值得进一…</description>
+    </item>
+    <item>
+      <title>2026 年值得关注的 5 个未分类工具</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</guid>
+      <pubDate>Sun, 13 Dec 2026 11:28:03 +0000</pubDate>
+      <category>未分类</category>
+      <description>未分类 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. kotodayori: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用。 2. Seekflo: A Tool…</description>
+    </item>
     <item>
       <title>ScreenFit：值得关注的科技工具</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-12-screenfit-0ac13853.html</link>
@@ -45,14 +61,6 @@
       <pubDate>Wed, 09 Dec 2026 09:20:35 +0000</pubDate>
       <category>AI</category>
       <description>产品速览 Nano Banana 3 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“AI”类别。官方 Feed 给出的原始简介是： Google&#39;s image model with 8K output, transparency and layers 从这段公…</description>
-    </item>
-    <item>
-      <title>2026 年值得关注的 5 个未分类工具</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</guid>
-      <pubDate>Tue, 08 Dec 2026 09:39:15 +0000</pubDate>
-      <category>未分类</category>
-      <description>未分类 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. Seekflo: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用。 2. Spelly: A Tool Wor…</description>
     </item>
     <item>
       <title>Seekflo：值得关注的科技工具</title>
@@ -157,14 +165,6 @@
       <pubDate>Thu, 26 Nov 2026 06:38:33 +0000</pubDate>
       <category>AI</category>
       <description>产品速览 PartGenie 2.0 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“AI”类别。官方 Feed 给出的原始简介是： The AI workspace for hardware engineering 从这段公开信息来看，它更适合被当作一个值得进一…</description>
-    </item>
-    <item>
-      <title>Ohhai：值得关注的科技工具</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-11-25-ohhai-e96cf172.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-11-25-ohhai-e96cf172.html</guid>
-      <pubDate>Wed, 25 Nov 2026 06:47:07 +0000</pubDate>
-      <category>AI</category>
-      <description>产品速览 Ohhai 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“AI”类别。官方 Feed 给出的原始简介是： Type messy, send clean: an AI keyboard for iPhone 从这段公开信息来看，它更适合被当作一个值得进一…</description>
     </item>
   </channel>
 </rss>
