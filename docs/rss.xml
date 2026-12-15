@@ -5,7 +5,15 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:12:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:12:38 +0000</lastBuildDate>
+    <item>
+      <title>Recallnor: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-15-recallnor-e004b661.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-15-recallnor-e004b661.html</guid>
+      <pubDate>Tue, 15 Dec 2026 18:12:38 +0000</pubDate>
+      <category>Developer Tools</category>
+      <description>Quick overview Recallnor is a recent Product Hunt launch listed in the Developer Tools category. The public feed describes it this way: Keep your Clau…</description>
+    </item>
     <item>
       <title>own.page 2.0: A Tool Worth Watching</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-14-own-page-2-0-af2f8bd7.html</link>
@@ -157,14 +165,6 @@
       <pubDate>Sat, 28 Nov 2026 06:03:57 +0000</pubDate>
       <category>AI</category>
       <description>Quick overview Ploid is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: People search for AI agents, ac…</description>
-    </item>
-    <item>
-      <title>ExtraOrbital: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-27-extraorbital-c481d100.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-27-extraorbital-c481d100.html</guid>
-      <pubDate>Fri, 27 Nov 2026 06:28:41 +0000</pubDate>
-      <category>AI</category>
-      <description>Quick overview ExtraOrbital is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: ✦ Open bar databases, st…</description>
     </item>
   </channel>
 </rss>
