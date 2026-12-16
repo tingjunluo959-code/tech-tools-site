@@ -5,7 +5,15 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:12:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:54:47 +0000</lastBuildDate>
+    <item>
+      <title>CapTable by Lovie: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-16-captable-by-lovie-39a182d4.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-16-captable-by-lovie-39a182d4.html</guid>
+      <pubDate>Wed, 16 Dec 2026 10:54:47 +0000</pubDate>
+      <category>Design</category>
+      <description>Quick overview CapTable by Lovie is a recent Product Hunt launch listed in the Design category. The public feed describes it this way: Your cap table,…</description>
+    </item>
     <item>
       <title>Recallnor: A Tool Worth Watching</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-15-recallnor-e004b661.html</link>
@@ -157,14 +165,6 @@
       <pubDate>Sun, 29 Nov 2026 05:22:24 +0000</pubDate>
       <category>未分类</category>
       <description>Quick overview ro is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: I won&#39;t bother you That short des…</description>
-    </item>
-    <item>
-      <title>Ploid: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-28-ploid-e2a1983b.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-11-28-ploid-e2a1983b.html</guid>
-      <pubDate>Sat, 28 Nov 2026 06:03:57 +0000</pubDate>
-      <category>AI</category>
-      <description>Quick overview Ploid is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: People search for AI agents, ac…</description>
     </item>
   </channel>
 </rss>
