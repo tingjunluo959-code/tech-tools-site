@@ -5,14 +5,22 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:47:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:42:40 +0000</lastBuildDate>
     <item>
-      <title>2026: Top 3 Collaboration Tools to Watch</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-collaboration-11a2b0f9.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-collaboration-11a2b0f9.html</guid>
-      <pubDate>Fri, 18 Dec 2026 03:47:27 +0000</pubDate>
-      <category>Collaboration</category>
-      <description>Top tools in Collaboration A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before…</description>
+      <title>2026: Top 5 AI Tools to Watch</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
+      <pubDate>Sat, 19 Dec 2026 03:42:40 +0000</pubDate>
+      <category>AI</category>
+      <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
+    </item>
+    <item>
+      <title>Inflow AI: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-19-inflow-ai-18ce7786.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-19-inflow-ai-18ce7786.html</guid>
+      <pubDate>Sat, 19 Dec 2026 03:42:40 +0000</pubDate>
+      <category>AI</category>
+      <description>Quick overview Inflow AI is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Bring AI to every text fiel…</description>
     </item>
     <item>
       <title>LayerPx: A Tool Worth Watching</title>
@@ -21,6 +29,14 @@
       <pubDate>Fri, 18 Dec 2026 03:47:27 +0000</pubDate>
       <category>Collaboration</category>
       <description>Quick overview LayerPx is a recent Product Hunt launch listed in the Collaboration category. The public feed describes it this way: From messy ideas t…</description>
+    </item>
+    <item>
+      <title>2026: Top 3 Collaboration Tools to Watch</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-collaboration-11a2b0f9.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-collaboration-11a2b0f9.html</guid>
+      <pubDate>Fri, 18 Dec 2026 03:47:27 +0000</pubDate>
+      <category>Collaboration</category>
+      <description>Top tools in Collaboration A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before…</description>
     </item>
     <item>
       <title>2026: Top 5 未分类 Tools to Watch</title>
@@ -53,14 +69,6 @@
       <pubDate>Tue, 15 Dec 2026 18:12:38 +0000</pubDate>
       <category>Developer Tools</category>
       <description>Quick overview Recallnor is a recent Product Hunt launch listed in the Developer Tools category. The public feed describes it this way: Keep your Clau…</description>
-    </item>
-    <item>
-      <title>2026: Top 5 AI Tools to Watch</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
-      <pubDate>Mon, 14 Dec 2026 12:12:41 +0000</pubDate>
-      <category>AI</category>
-      <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
     </item>
     <item>
       <title>own.page 2.0: A Tool Worth Watching</title>
@@ -157,14 +165,6 @@
       <pubDate>Thu, 03 Dec 2026 23:29:41 +0000</pubDate>
       <category>AI</category>
       <description>Quick overview VoxFusion Command Mode is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Voice commands…</description>
-    </item>
-    <item>
-      <title>Friday: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-02-friday-bb4a775f.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-02-friday-bb4a775f.html</guid>
-      <pubDate>Wed, 02 Dec 2026 19:54:48 +0000</pubDate>
-      <category>Developer Tools</category>
-      <description>Quick overview Friday is a recent Product Hunt launch listed in the Developer Tools category. The public feed describes it this way: Claude Code write…</description>
     </item>
   </channel>
 </rss>
