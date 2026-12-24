@@ -5,14 +5,14 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:38:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:44:00 +0000</lastBuildDate>
     <item>
-      <title>Flowhow: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-23-flowhow-5d753ec4.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-23-flowhow-5d753ec4.html</guid>
-      <pubDate>Wed, 23 Dec 2026 04:38:47 +0000</pubDate>
-      <category>未分类</category>
-      <description>Quick overview Flowhow is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: The context layer for how yo…</description>
+      <title>Cherrypick: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-24-cherrypick-78116375.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-24-cherrypick-78116375.html</guid>
+      <pubDate>Thu, 24 Dec 2026 04:44:00 +0000</pubDate>
+      <category>Design</category>
+      <description>Quick overview Cherrypick is a recent Product Hunt launch listed in the Design category. The public feed describes it this way: Turn visual references…</description>
     </item>
     <item>
       <title>2026: Top 5 未分类 Tools to Watch</title>
@@ -21,6 +21,14 @@
       <pubDate>Wed, 23 Dec 2026 04:38:47 +0000</pubDate>
       <category>未分类</category>
       <description>Top tools in 未分类 A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
+    </item>
+    <item>
+      <title>Flowhow: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-23-flowhow-5d753ec4.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-23-flowhow-5d753ec4.html</guid>
+      <pubDate>Wed, 23 Dec 2026 04:38:47 +0000</pubDate>
+      <category>未分类</category>
+      <description>Quick overview Flowhow is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: The context layer for how yo…</description>
     </item>
     <item>
       <title>Readwise Books: A Tool Worth Watching</title>
@@ -63,20 +71,20 @@
       <description>Quick overview Inflow AI is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Bring AI to every text fiel…</description>
     </item>
     <item>
-      <title>LayerPx: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-18-layerpx-a46b51f5.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-18-layerpx-a46b51f5.html</guid>
-      <pubDate>Fri, 18 Dec 2026 03:47:27 +0000</pubDate>
-      <category>Collaboration</category>
-      <description>Quick overview LayerPx is a recent Product Hunt launch listed in the Collaboration category. The public feed describes it this way: From messy ideas t…</description>
-    </item>
-    <item>
       <title>2026: Top 3 Collaboration Tools to Watch</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-collaboration-11a2b0f9.html</link>
       <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-collaboration-11a2b0f9.html</guid>
       <pubDate>Fri, 18 Dec 2026 03:47:27 +0000</pubDate>
       <category>Collaboration</category>
       <description>Top tools in Collaboration A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before…</description>
+    </item>
+    <item>
+      <title>LayerPx: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-18-layerpx-a46b51f5.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-18-layerpx-a46b51f5.html</guid>
+      <pubDate>Fri, 18 Dec 2026 03:47:27 +0000</pubDate>
+      <category>Collaboration</category>
+      <description>Quick overview LayerPx is a recent Product Hunt launch listed in the Collaboration category. The public feed describes it this way: From messy ideas t…</description>
     </item>
     <item>
       <title>Google Lyria 4: A Tool Worth Watching</title>
@@ -157,14 +165,6 @@
       <pubDate>Tue, 08 Dec 2026 09:39:15 +0000</pubDate>
       <category>未分类</category>
       <description>Quick overview Seekflo is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: Parallel dialing for more co…</description>
-    </item>
-    <item>
-      <title>Spelly: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-07-spelly-1201cff6.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-07-spelly-1201cff6.html</guid>
-      <pubDate>Mon, 07 Dec 2026 05:57:18 +0000</pubDate>
-      <category>未分类</category>
-      <description>Quick overview Spelly is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: See where your pronunciation…</description>
     </item>
   </channel>
 </rss>
