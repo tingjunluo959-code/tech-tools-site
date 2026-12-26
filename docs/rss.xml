@@ -5,14 +5,22 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:27:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:25:17 +0000</lastBuildDate>
     <item>
       <title>2026: Top 5 AI Tools to Watch</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
       <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
-      <pubDate>Fri, 25 Dec 2026 04:27:21 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 04:25:17 +0000</pubDate>
       <category>AI</category>
       <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
+    </item>
+    <item>
+      <title>LangChain raven-1: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-26-langchain-raven-1-0df12461.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-26-langchain-raven-1-0df12461.html</guid>
+      <pubDate>Sat, 26 Dec 2026 04:25:17 +0000</pubDate>
+      <category>AI</category>
+      <description>Quick overview LangChain raven 1 is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Evaluate agent traj…</description>
     </item>
     <item>
       <title>ChatGPT Dot for Meetings: A Tool Worth Watching</title>
@@ -157,14 +165,6 @@
       <pubDate>Thu, 10 Dec 2026 12:45:44 +0000</pubDate>
       <category>AI</category>
       <description>Quick overview AI Search Console by Writesonic is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Searc…</description>
-    </item>
-    <item>
-      <title>Nano Banana 3: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-09-nano-banana-3-2fcebe00.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-09-nano-banana-3-2fcebe00.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:20:35 +0000</pubDate>
-      <category>AI</category>
-      <description>Quick overview Nano Banana 3 is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Google&#39;s image model wi…</description>
     </item>
   </channel>
 </rss>
