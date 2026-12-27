@@ -5,14 +5,22 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:25:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:03:17 +0000</lastBuildDate>
     <item>
       <title>2026: Top 5 AI Tools to Watch</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
       <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
-      <pubDate>Sat, 26 Dec 2026 04:25:17 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 04:03:17 +0000</pubDate>
       <category>AI</category>
       <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
+    </item>
+    <item>
+      <title>Google Stitch Skills: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-27-google-stitch-skills-754fe029.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-27-google-stitch-skills-754fe029.html</guid>
+      <pubDate>Sun, 27 Dec 2026 04:03:17 +0000</pubDate>
+      <category>AI</category>
+      <description>Quick overview Google Stitch Skills is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Give AI coding a…</description>
     </item>
     <item>
       <title>LangChain raven-1: A Tool Worth Watching</title>
@@ -157,14 +165,6 @@
       <pubDate>Fri, 11 Dec 2026 13:30:22 +0000</pubDate>
       <category>AI</category>
       <description>Quick overview Behavly is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Agentic Analytics and Lifecyc…</description>
-    </item>
-    <item>
-      <title>AI Search Console by Writesonic: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-10-ai-search-console-by-writesonic-d06c6f9c.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-10-ai-search-console-by-writesonic-d06c6f9c.html</guid>
-      <pubDate>Thu, 10 Dec 2026 12:45:44 +0000</pubDate>
-      <category>AI</category>
-      <description>Quick overview AI Search Console by Writesonic is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Searc…</description>
     </item>
   </channel>
 </rss>
