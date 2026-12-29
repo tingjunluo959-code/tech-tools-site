@@ -5,7 +5,23 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:33:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:46:18 +0000</lastBuildDate>
+    <item>
+      <title>2026 年值得关注的 5 个未分类工具</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</guid>
+      <pubDate>Tue, 29 Dec 2026 05:46:18 +0000</pubDate>
+      <category>未分类</category>
+      <description>未分类 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. ZigZag: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用。 2. Blood Browser: A To…</description>
+    </item>
+    <item>
+      <title>ZigZag：值得关注的科技工具</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-29-zigzag-c948f0d6.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-29-zigzag-c948f0d6.html</guid>
+      <pubDate>Tue, 29 Dec 2026 05:46:18 +0000</pubDate>
+      <category>未分类</category>
+      <description>产品速览 ZigZag 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： Modern tools for machine embroidery 从这段公开信息来看，它更适合被当作一个值得进一步了解的新工具。由于 F…</description>
+    </item>
     <item>
       <title>Blood Browser：值得关注的科技工具</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-28-blood-browser-ea96eadf.html</link>
@@ -13,14 +29,6 @@
       <pubDate>Mon, 28 Dec 2026 04:33:24 +0000</pubDate>
       <category>未分类</category>
       <description>产品速览 Blood Browser 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： A 26 MB headless browser written from scratch in Blood 从这段公开信息来看…</description>
-    </item>
-    <item>
-      <title>2026 年值得关注的 5 个未分类工具</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</guid>
-      <pubDate>Mon, 28 Dec 2026 04:33:24 +0000</pubDate>
-      <category>未分类</category>
-      <description>未分类 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. Blood Browser: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用。 2. Flowhow: A T…</description>
     </item>
     <item>
       <title>2026 年值得关注的 5 个AI工具</title>
@@ -157,14 +165,6 @@
       <pubDate>Sun, 13 Dec 2026 11:28:03 +0000</pubDate>
       <category>未分类</category>
       <description>产品速览 kotodayori 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： Type safe webhook routing for every runtime 从这段公开信息来看，它更适合被当作一个值得进一…</description>
-    </item>
-    <item>
-      <title>ScreenFit：值得关注的科技工具</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-12-screenfit-0ac13853.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-12-screenfit-0ac13853.html</guid>
-      <pubDate>Sat, 12 Dec 2026 13:31:00 +0000</pubDate>
-      <category>Collaboration</category>
-      <description>产品速览 ScreenFit 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“Collaboration”类别。官方 Feed 给出的原始简介是： Make your shared screen readable in every meeting 从这段公开信息来…</description>
     </item>
   </channel>
 </rss>
