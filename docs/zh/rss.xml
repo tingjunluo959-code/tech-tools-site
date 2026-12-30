@@ -5,7 +5,23 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:46:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:46:57 +0000</lastBuildDate>
+    <item>
+      <title>NVIDIA Open Computer Agent (NOCA)：值得关注的科技工具</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-30-nvidia-open-computer-agent-noca-b4955263.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-30-nvidia-open-computer-agent-noca-b4955263.html</guid>
+      <pubDate>Wed, 30 Dec 2026 04:46:57 +0000</pubDate>
+      <category>AI</category>
+      <description>产品速览 NVIDIA Open Computer Agent NOCA 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“AI”类别。官方 Feed 给出的原始简介是： Open source AI agent for secure computer automa…</description>
+    </item>
+    <item>
+      <title>2026 年值得关注的 5 个AI工具</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-ai-11fb682b.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-ai-11fb682b.html</guid>
+      <pubDate>Wed, 30 Dec 2026 04:46:57 +0000</pubDate>
+      <category>AI</category>
+      <description>AI 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. NVIDIA Open Computer Agent NOCA : A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试…</description>
+    </item>
     <item>
       <title>2026 年值得关注的 5 个未分类工具</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-tools-54b89f90.html</link>
@@ -29,14 +45,6 @@
       <pubDate>Mon, 28 Dec 2026 04:33:24 +0000</pubDate>
       <category>未分类</category>
       <description>产品速览 Blood Browser 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： A 26 MB headless browser written from scratch in Blood 从这段公开信息来看…</description>
-    </item>
-    <item>
-      <title>2026 年值得关注的 5 个AI工具</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-ai-11fb682b.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/top-ai-11fb682b.html</guid>
-      <pubDate>Sun, 27 Dec 2026 04:03:17 +0000</pubDate>
-      <category>AI</category>
-      <description>AI 工具观察榜 本榜单按最近 Product Hunt 文章整理，仅用于发现候选工具。功能、价格、隐私与服务条款请以各产品官网为准。 1. Google Stitch Skills: A Tool Worth Watching 这是近期值得继续观察的候选工具，建议先小范围试用。 2. LangCh…</description>
     </item>
     <item>
       <title>Google Stitch Skills：值得关注的科技工具</title>
@@ -157,14 +165,6 @@
       <pubDate>Mon, 14 Dec 2026 12:12:41 +0000</pubDate>
       <category>AI</category>
       <description>产品速览 own.page 2.0 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“AI”类别。官方 Feed 给出的原始简介是： Paste one link. AI builds your bento link in bio 从这段公开信息来看，它更适合被当作…</description>
-    </item>
-    <item>
-      <title>kotodayori：值得关注的科技工具</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-13-kotodayori-4506f92b.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/zh/posts/2026-12-13-kotodayori-4506f92b.html</guid>
-      <pubDate>Sun, 13 Dec 2026 11:28:03 +0000</pubDate>
-      <category>未分类</category>
-      <description>产品速览 kotodayori 是近期出现在 Product Hunt 上的一款科技产品，目前 Feed 将它归在“未分类”类别。官方 Feed 给出的原始简介是： Type safe webhook routing for every runtime 从这段公开信息来看，它更适合被当作一个值得进一…</description>
     </item>
   </channel>
 </rss>

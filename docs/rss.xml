@@ -5,7 +5,23 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:46:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:46:57 +0000</lastBuildDate>
+    <item>
+      <title>2026: Top 5 AI Tools to Watch</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
+      <pubDate>Wed, 30 Dec 2026 04:46:57 +0000</pubDate>
+      <category>AI</category>
+      <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
+    </item>
+    <item>
+      <title>NVIDIA Open Computer Agent (NOCA): A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-30-nvidia-open-computer-agent-noca-b4955263.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-30-nvidia-open-computer-agent-noca-b4955263.html</guid>
+      <pubDate>Wed, 30 Dec 2026 04:46:57 +0000</pubDate>
+      <category>AI</category>
+      <description>Quick overview NVIDIA Open Computer Agent NOCA is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Open…</description>
+    </item>
     <item>
       <title>2026: Top 5 未分类 Tools to Watch</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-tools-54b89f90.html</link>
@@ -29,14 +45,6 @@
       <pubDate>Mon, 28 Dec 2026 04:33:24 +0000</pubDate>
       <category>未分类</category>
       <description>Quick overview Blood Browser is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: A 26 MB headless brows…</description>
-    </item>
-    <item>
-      <title>2026: Top 5 AI Tools to Watch</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
-      <pubDate>Sun, 27 Dec 2026 04:03:17 +0000</pubDate>
-      <category>AI</category>
-      <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
     </item>
     <item>
       <title>Google Stitch Skills: A Tool Worth Watching</title>
@@ -157,14 +165,6 @@
       <pubDate>Mon, 14 Dec 2026 12:12:41 +0000</pubDate>
       <category>AI</category>
       <description>Quick overview own.page 2.0 is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Paste one link. AI build…</description>
-    </item>
-    <item>
-      <title>kotodayori: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-13-kotodayori-4506f92b.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-13-kotodayori-4506f92b.html</guid>
-      <pubDate>Sun, 13 Dec 2026 11:28:03 +0000</pubDate>
-      <category>未分类</category>
-      <description>Quick overview kotodayori is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: Type safe webhook routing…</description>
     </item>
   </channel>
 </rss>
