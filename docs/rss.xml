@@ -5,14 +5,22 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:46:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:52:13 +0000</lastBuildDate>
     <item>
       <title>2026: Top 5 AI Tools to Watch</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
       <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
-      <pubDate>Wed, 30 Dec 2026 04:46:57 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 04:52:13 +0000</pubDate>
       <category>AI</category>
       <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
+    </item>
+    <item>
+      <title>Left on README: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-31-left-on-readme-44873552.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-31-left-on-readme-44873552.html</guid>
+      <pubDate>Thu, 31 Dec 2026 04:52:13 +0000</pubDate>
+      <category>AI</category>
+      <description>Quick overview Left on README is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: See how you treat your…</description>
     </item>
     <item>
       <title>NVIDIA Open Computer Agent (NOCA): A Tool Worth Watching</title>
@@ -157,14 +165,6 @@
       <pubDate>Tue, 15 Dec 2026 18:12:38 +0000</pubDate>
       <category>Developer Tools</category>
       <description>Quick overview Recallnor is a recent Product Hunt launch listed in the Developer Tools category. The public feed describes it this way: Keep your Clau…</description>
-    </item>
-    <item>
-      <title>own.page 2.0: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-14-own-page-2-0-af2f8bd7.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-14-own-page-2-0-af2f8bd7.html</guid>
-      <pubDate>Mon, 14 Dec 2026 12:12:41 +0000</pubDate>
-      <category>AI</category>
-      <description>Quick overview own.page 2.0 is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Paste one link. AI build…</description>
     </item>
   </channel>
 </rss>
