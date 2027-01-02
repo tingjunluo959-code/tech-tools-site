@@ -5,12 +5,20 @@
     <link>https://tingjunluo959-code.github.io/tech-tools-site/</link>
     <description>A daily, source-aware look at new tools from Product Hunt.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:10:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:41:54 +0000</lastBuildDate>
+    <item>
+      <title>Skope: A Tool Worth Watching</title>
+      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2027-01-02-skope-1803ad54.html</link>
+      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2027-01-02-skope-1803ad54.html</guid>
+      <pubDate>Sat, 02 Jan 2027 04:41:54 +0000</pubDate>
+      <category>AI</category>
+      <description>Quick overview Skope is a recent Product Hunt launch listed in the AI category. The public feed describes it this way: Give your AI agent taste in des…</description>
+    </item>
     <item>
       <title>2027: Top 5 AI Tools to Watch</title>
       <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</link>
       <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/top-ai-11fb682b.html</guid>
-      <pubDate>Fri, 01 Jan 2027 05:10:24 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 04:41:54 +0000</pubDate>
       <category>AI</category>
       <description>Top tools in AI A rolling shortlist based on recent Product Hunt coverage. Verify current features and pricing on each official page before deciding.…</description>
     </item>
@@ -157,14 +165,6 @@
       <pubDate>Thu, 17 Dec 2026 04:30:06 +0000</pubDate>
       <category>未分类</category>
       <description>Quick overview Google Lyria 4 is a recent Product Hunt launch listed in the 未分类 category. The public feed describes it this way: Make, edit and remix…</description>
-    </item>
-    <item>
-      <title>CapTable by Lovie: A Tool Worth Watching</title>
-      <link>https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-16-captable-by-lovie-39a182d4.html</link>
-      <guid isPermaLink="true">https://tingjunluo959-code.github.io/tech-tools-site/posts/2026-12-16-captable-by-lovie-39a182d4.html</guid>
-      <pubDate>Wed, 16 Dec 2026 10:54:47 +0000</pubDate>
-      <category>Design</category>
-      <description>Quick overview CapTable by Lovie is a recent Product Hunt launch listed in the Design category. The public feed describes it this way: Your cap table,…</description>
     </item>
   </channel>
 </rss>
